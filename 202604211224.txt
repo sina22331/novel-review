@@ -1,0 +1,20 @@
+novel-review/
+├── ✅ SKILL.md                                  (消息 #1)
+├── ✅ README.md                                 (消息 #4)
+├── scripts/
+│   ├── ✅ extract_text.py                       (消息 #2)
+│   ├── ✅ preprocess.py                         (消息 #2)
+│   ├── ✅ detect_ai_style.py                    (消息 #2)
+│   ├── ✅ check_outline.py                      (消息 #2)
+│   ├── ✅ check_sensitive.py                    (消息 #2)
+│   ├── ✅ analyze_quality.py                    (消息 #2)
+│   └── ✅ generate_report.py                    (消息 #2)
+├── references/
+│   ├── ✅ ai_cliche_words.json                  (消息 #3)
+│   ├── ✅ ai_patterns.json                      (消息 #3)
+│   ├── ✅ sensitive_words.json                  (消息 #3)
+│   └── ✅ platform_rules.md                     (消息 #3)
+└── templates/
+    ├── ✅ report_template.md                    (消息 #4)
+    ├── ✅ outline_template.md                   (消息 #4)
+    └── ✅ character_template.md                 (消息 #4)

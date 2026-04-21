@@ -1,0 +1,146 @@
+{
+  "政治敏感": [
+    {
+      "word": "六四",
+      "level": "high",
+      "platforms": ["generic", "qidian", "jjwxc", "fanqie", "wechatread"],
+      "suggestion": "必须删除或完全改写"
+    },
+    {
+      "word": "法轮",
+      "level": "high",
+      "platforms": ["generic", "qidian", "jjwxc", "fanqie", "wechatread"],
+      "suggestion": "必须删除"
+    }
+  ],
+  "色情低俗": [
+    {
+      "word": "做爱",
+      "level": "high",
+      "platforms": ["qidian", "fanqie", "wechatread"],
+      "suggestion": "改为隐晦表达或场景跳过"
+    },
+    {
+      "word": "性器",
+      "level": "high",
+      "platforms": ["generic", "qidian", "jjwxc", "fanqie", "wechatread"],
+      "suggestion": "必须删除"
+    },
+    {
+      "word": "勃起",
+      "level": "high",
+      "platforms": ["qidian", "fanqie", "wechatread"],
+      "suggestion": "替换或删除"
+    },
+    {
+      "word": "高潮",
+      "level": "low",
+      "platforms": ["qidian", "fanqie"],
+      "suggestion": "如非生理含义可保留（如剧情高潮）"
+    },
+    {
+      "word": "脱光",
+      "level": "medium",
+      "platforms": ["qidian", "fanqie"],
+      "suggestion": "改为间接描写"
+    },
+    {
+      "word": "胸脯",
+      "level": "low",
+      "platforms": ["qidian", "fanqie"],
+      "suggestion": "视频度调整"
+    },
+    {
+      "word": "床戏",
+      "level": "medium",
+      "platforms": ["qidian", "fanqie"],
+      "suggestion": "改为暗示性描写"
+    }
+  ],
+  "暴力血腥": [
+    {
+      "word": "脑浆",
+      "level": "high",
+      "platforms": ["qidian", "jjwxc", "fanqie", "wechatread"],
+      "suggestion": "改为'血肉模糊'等弱化表达"
+    },
+    {
+      "word": "肠子",
+      "level": "medium",
+      "platforms": ["qidian", "jjwxc", "fanqie"],
+      "suggestion": "弱化处理"
+    },
+    {
+      "word": "凌迟",
+      "level": "medium",
+      "platforms": ["qidian", "jjwxc", "fanqie"],
+      "suggestion": "可保留但避免详细描写"
+    },
+    {
+      "word": "碎尸",
+      "level": "high",
+      "platforms": ["qidian", "jjwxc", "fanqie", "wechatread"],
+      "suggestion": "弱化或删除"
+    },
+    {
+      "word": "断肢",
+      "level": "medium",
+      "platforms": ["qidian", "fanqie"],
+      "suggestion": "弱化描写"
+    }
+  ],
+  "违法犯罪": [
+    {
+      "word": "海洛因",
+      "level": "high",
+      "platforms": ["generic", "qidian", "jjwxc", "fanqie", "wechatread"],
+      "suggestion": "改为虚构毒品名"
+    },
+    {
+      "word": "冰毒",
+      "level": "high",
+      "platforms": ["generic", "qidian", "jjwxc", "fanqie", "wechatread"],
+      "suggestion": "改为虚构毒品名"
+    },
+    {
+      "word": "制毒",
+      "level": "high",
+      "platforms": ["generic", "qidian", "jjwxc", "fanqie", "wechatread"],
+      "suggestion": "避免详细描写流程"
+    },
+    {
+      "word": "自杀方法",
+      "level": "high",
+      "platforms": ["generic", "qidian", "jjwxc", "fanqie", "wechatread"],
+      "suggestion": "禁止具体描述"
+    }
+  ],
+  "宗教民族": [
+    {
+      "word": "真主",
+      "level": "medium",
+      "platforms": ["generic", "qidian", "jjwxc", "fanqie", "wechatread"],
+      "suggestion": "敏感语境下避免使用"
+    },
+    {
+      "word": "圣战",
+      "level": "high",
+      "platforms": ["generic", "qidian", "jjwxc", "fanqie", "wechatread"],
+      "suggestion": "必须删除"
+    }
+  ],
+  "封建迷信": [
+    {
+      "word": "跳大神",
+      "level": "low",
+      "platforms": ["fanqie", "wechatread"],
+      "suggestion": "宣传性描写需弱化"
+    },
+    {
+      "word": "驱邪做法",
+      "level": "low",
+      "platforms": ["fanqie"],
+      "suggestion": "玄幻题材可保留"
+    }
+  ]
+}
